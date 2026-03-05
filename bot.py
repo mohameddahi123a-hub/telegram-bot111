@@ -7,8 +7,8 @@ from telegram.ext import (
     filters,
 )
 
-TOKEN = "PUT_YOUR_TOKEN_HERE"
-OWNER_ID = 123456789  # حط ايديك هنا
+TOKEN = "8738867285:AAFmv5q8BngW41mmYuBMB3V3QtqlEt-ydj8"
+OWNER_ID = 5442526439
 
 waiting_replies = {}
 
